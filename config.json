@@ -1,0 +1,35 @@
+{
+  "region": {
+    "x": 100,
+    "y": 100,
+    "width": 800,
+    "height": 600
+  },
+  "monitor": 1,
+  "capture": {
+    "fps": 8,
+    "max_duration_seconds": 30
+  },
+  "export": {
+    "scale_factor": 0.5,
+    "scale_width": 0,
+    "max_colors": 16,
+    "dither": "bayer:bayer_scale=5",
+    "grain": 18,
+    "grain_animated": false,
+    "stats_mode": "diff",
+    "loop": 0,
+    "extra_ffmpeg_args": []
+  },
+  "output": {
+    "directory": "exports",
+    "filename_prefix": "capture"
+  },
+  "hotkey": "f9",
+  "sound": true,
+  "overlay": {
+    "border_color": "#ff2d2d",
+    "border_width": 3,
+    "transparent_color": "magenta"
+  }
+}

@@ -1,0 +1,4 @@
+lib/ffmpeg.exe
+exports/
+__pycache__/
+*.pyc
